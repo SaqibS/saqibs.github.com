@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: system-ui, sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+h1, h2 {
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  clear: both;
+}
+
+.headshot {
+  float: right;
+  width: 160px;
+  max-width: 35%;
+  height: auto;
+  margin: 0 0 1rem 1.5rem;
+  border-radius: 8px;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
